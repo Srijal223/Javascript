@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOM internals part2</title>
+    <style>
+        .box{
+            width: 50px;
+            height: 50px;
+            margin: 9px;
+            padding: 9px;
+            border: 3px solid black;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="box">srijal1</div>
+        <div class="box">srijal2</div>
+        <div id = red1 class="box">srijal3</div>
+        <div id = redboc class="box">srijal4</div>
+        <div class="box">srijal5</div>
+        <div class="box">srijal5</div>
+        <div class="box">srijal5</div>
+    </div>
+    <script >
+         let boxes = document.getElementsByClassName("box");
+       console.log(boxes)
+
+
+document.getElementById("redboc").style.backgroundColor = "red";
+document.getElementById("red1").style.backgroundColor = "yellow";
+
+document.querySelector(".box").style.backgroundColor= "purple";
+         
+document.querySelectorAll(".box").forEach(e=>{
+    e.style.backgroundColor =" aqua";
+})
+
+      
+    </script>
+    
+</body>
+</html>

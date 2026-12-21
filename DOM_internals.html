@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOM internals</title>
+    <style>
+        .boxes {
+            display: flex;
+            gap: 45px;
+        }
+
+        .box {
+            height: 25px;
+            width: 25px;
+            margin: 5px;
+            padding: 5px;
+            border: 2px solid black;
+
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="boxes">
+        <div class="box">
+            <div class="boc"></div>
+        </div>
+        <div class="box"></div>
+        <div class="box"></div>
+        <div class="box"></div>
+        <div class="box"></div>
+    </div>
+    <script>
+    //     document.body.firstElementChild.firstElementChild.firstElementChild
+    //         < div class=​"boc" >​ ​</div >
+    //             document.body.firstElementChild.children
+    //     HTMLCollection(2)[div.box, script]
+    //     document.body.firstElementChild.children[0]
+
+    //         < div class=​"box" >​…​</div >
+    //             document.body.firstElementChild.children[1]
+
+    //             < div class=​"box" >​…​</div >
+
+    //                 VM3902: 3 Uncaught SyntaxError: Unexpected token 'class'(at VM3902: 3: 6)
+    //     2DOM_internals.html ? v…-livepreview=true: 1 Uncaught(in promise) Error: A listener indicated an asynchronous response by returning true, but the message channel closed before a response was received
+    //     document.body.firstElementChild.children[3].nextElementSibling
+    //     VM4137: 1 Uncaught TypeError: Cannot read properties of undefined(reading 'nextElementSibling')
+    //     at < anonymous >: 1: 45
+    //     document.body.firstElementChild.children[0]
+    //         < div class=​"box" >​…​</div >
+    //             document.body.firstElementChild.children[0].nextElementSibling
+    //             < script >​ ​</script>​
+    <!-- // document.body.firstElementChild.children[3].nextElementSibling
+    // VM4421:1 Uncaught TypeError: Cannot read properties of undefined (reading 'nextElementSibling')
+    // at <anonymous>:1:45
+    //     document.body.firstElementChild.children[0].firstElementChild.nextElementSibling -->
+
+
+        </script>
+
+</body>
+
+</html>

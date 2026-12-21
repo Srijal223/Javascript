@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        // always taking number as prompt using string value
+
+
+        let n1 = Number(prompt("Enter your first Number:"))
+        let n2 = Number(prompt("Enter your Second Number:"))
+        let opr = prompt("Enter Opertation")
+        let random = Math.random()
+        console.log(random)
+
+        if ((random < 0.5) && (opr == "+")) {
+            alert(n1 - n2);
+        }
+        else if ((random < 0.5) && (opr == "*")) {
+            alert(n1 + n2);
+        }
+        else if ((random < 0.5) && (opr == "-")) {
+            alert(n1 / n2);
+        }
+        else if ((random < 0.5) && (opr == "/")) {
+            alert(n1 ** n2);
+        }
+        else if (opr == "+") {
+            alert(n1 + n2)
+        }
+        else if (opr == "-") {
+            alert(n1 - n2)
+        }
+        else if (opr == "*") {
+            alert(n1 * n2)
+        }
+        else if (opr == "/") {
+            alert(n1 / n2)
+        }
+
+
+
+
+    </script>
+</head>
+
+<body>
+
+</body>
+
+</html>

@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript events</title>
+</head>
+
+<body>
+    <div class="container">
+        <div class="box">This is a box    </div>
+        <button id="btn">  click on me  </button>
+    </div>
+    <script>
+        let button = document.getElementById("btn")
+        // button.addEventListener("click",()=>{
+        //     alert("you clicked on it!")
+        // })
+        // button.addEventListener("dblclick",()=>{
+        //     alert("you clicked on it!")
+        // })
+        button.addEventListener("click", () => {
+            document.querySelector(".box").innerHTML = "<b>YOu were clicked</b>dgajzgh"
+        })
+        button.addEventListener("contextmenu", () => {
+            alert("you clicked ")
+        })
+        document.addEventListener("keydown", (e) => {
+            console.log(e)
+        })
+
+    </script>
+
+</body>
+
+</html>
